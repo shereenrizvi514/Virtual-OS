@@ -201,15 +201,4 @@ This simulator helps students learn:
 - [ ] Multi-user Support
 - [ ] Advanced Scheduling Algorithms
 - [ ] Docker Deployment
-
----
-
-## 👨‍💻ن Author
-
-> Developed as an **Operating System Lab Final Project**.
-
----
-
-<div align="center">
-  <sub>Built with ❤️ for OS Education</sub>
-</div>
+ 
